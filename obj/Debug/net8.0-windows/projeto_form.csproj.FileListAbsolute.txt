@@ -1,0 +1,104 @@
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\projeto_form.exe
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\projeto_form.deps.json
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\projeto_form.runtimeconfig.json
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\projeto_form.pdb
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.AssemblyReference.cache
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.tabela_alunos.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Alunos_gestao_form.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Checar.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Classecs.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Consultor_de_notas.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Cursos.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Curso_form.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Detalhes_aluno.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Form1.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Gestao_professores.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Gestao_professores_form.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Horario_professor.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Horario_professorer_form.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Imprimir_.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Notas_form.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.Properties.Resources.resources
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.GenerateResource.cache
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.AssemblyInfoInputs.cache
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.AssemblyInfo.cs
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.CoreCompileInputs.cache
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_.8F7B05DA.Up2Date
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\refint\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.pdb
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\projeto_form.genruntimeconfig.cache
+C:\Users\Renat\Downloads\projeto_3\projeto_form\obj\Debug\net8.0-windows\ref\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\projeto_form.exe
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\projeto_form.deps.json
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\projeto_form.runtimeconfig.json
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\projeto_form.pdb
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Charting.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Quality.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.Snippets.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.System.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.WPFonts.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\PdfSharp.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\System.Data.SQLite.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\de\PdfSharp.Charting.resources.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\de\PdfSharp.resources.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\runtimes\linux-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\runtimes\osx-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\runtimes\win-x64\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\bin\Debug\net8.0-windows\runtimes\win-x86\native\SQLite.Interop.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.AssemblyReference.cache
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.tabela_alunos.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Alunos_gestao_form.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Checar.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Classecs.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Consultor_de_notas.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Cursos.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Curso_form.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Detalhes_aluno.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Form1.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Gestao_professores.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Gestao_professores_form.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Horario_professor.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Horario_professorer_form.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Imprimir_.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Notas_form.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.Properties.Resources.resources
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.GenerateResource.cache
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.AssemblyInfoInputs.cache
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.AssemblyInfo.cs
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.csproj.CoreCompileInputs.cache
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_.8F7B05DA.Up2Date
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\refint\projeto_form.dll
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.pdb
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\projeto_form.genruntimeconfig.cache
+C:\Users\Renat\Downloads\projeto_3\cópia do projeto\projeto_form\obj\Debug\net8.0-windows\ref\projeto_form.dll

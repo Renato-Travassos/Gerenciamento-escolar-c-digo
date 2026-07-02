@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Alunos_gestao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Alunos_gestao_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Checar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Classecs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Consultor_de_notas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Cursos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Curso_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Detalhes_aluno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gestao_professores.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Gestao_professores_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Horario_professor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Horario_professorer_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Imprimir_.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Notas_form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
